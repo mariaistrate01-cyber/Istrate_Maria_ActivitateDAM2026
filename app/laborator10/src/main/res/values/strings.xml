@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">laborator10</string>
+    <string name="adaug_student_nou">Adaugă Student Nou</string>
+    <string name="nume_student">Nume student</string>
+    <string name="grupa_ex_1054">Grupa (ex: 1054)</string>
+    <string name="medie">Medie</string>
+    <string name="salveaz_n_baza_de_date">Salvează în Baza de Date</string>
+    <string name="lista_studen_i_din_baza_de_date">Lista Studenți din Baza de Date</string>
+    <string name="deschide_ecran_ad_ugare">Deschide Ecran Adăugare</string>
+    <string name="filtreaz_studen_i_medie_8_5"><![CDATA[Filtrează Studenți (Medie >= 8.5)]]></string>
+</resources>

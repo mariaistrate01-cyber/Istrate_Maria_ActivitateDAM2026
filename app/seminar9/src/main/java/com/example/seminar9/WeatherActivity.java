@@ -75,7 +75,6 @@ public class WeatherActivity extends AppCompatActivity {
             @Override
             public void run() {
                 try {
-                    // PASUL 1: City Search
                     String encodedOras = URLEncoder.encode(numeOras, "UTF-8");
                     String linkCity = "https://dataservice.accuweather.com/locations/v1/cities/search?apikey="
                             + API_KEY + "&q=" + encodedOras;

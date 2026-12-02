@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AddStudentActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/adaug_student_nou"/>
+
+    <EditText
+        android:id="@+id/etNume"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/nume_student"/>
+
+    <EditText
+        android:id="@+id/etGrupa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/grupa_ex_1054"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etMedie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/medie"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/btnSalveaza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/salveaz_n_baza_de_date" />
+
+</LinearLayout>

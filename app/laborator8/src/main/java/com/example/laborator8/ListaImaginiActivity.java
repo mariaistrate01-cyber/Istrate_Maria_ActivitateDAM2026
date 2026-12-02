@@ -80,7 +80,6 @@ public class ListaImaginiActivity extends AppCompatActivity {
                     }
                 }
 
-                // POST-UL SE PUNE ÎN INTERIORUL EXECUTORULUI!
                 handler.post(new Runnable() {
                     @Override
                     public void run() {
